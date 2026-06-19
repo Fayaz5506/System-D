@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Unit test / coverage reports
+.pytest_cache/
+.coverage
+.htmlcov
+
+# OS files
+.DS_Store
+
+# Archive files
+*.zip
+*.tar.gz
+*.tgz
